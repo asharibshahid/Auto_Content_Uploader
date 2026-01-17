@@ -1,0 +1,14 @@
+burst_mode: true
+paths: { downloads: "./downloads", ready: "./ready", sessions: "C:/Users/war/social-burst-sessions" }
+platforms: { instagram: true, tiktok: true, youtube: true, x: true }
+video: { enforce_vertical: false, target_res: "1080x1920", max_duration_sec: 60 }
+captions_fast_local: true
+
+captions:
+  language_mix: ["roman_urdu","english"]
+  max_hashtags: 20
+  niche: ["islamic","motivation"]
+chrome_profile:
+  # ✨ naya khaali profile folder (Chrome isey first run par bana dega)
+  user_data_dir: "C:/social-burst-sessions/chrome_profile"
+  # profile_directory ko hata do ya empty chhor do
